@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+ VyomGarud – Landing Page (Web Developer Assessment)
 
-## Getting Started
+A modern, responsive landing page built for the **VyomGarud Web Developer Assignment**.  
+It showcases clean UI design, animations, custom Tailwind theming, and a modular Next.js structure.
 
-First, run the development server:
+**Live Demo:** https://vyom-garud-task.vercel.app/  
+**Repository:** https://github.com/PrachiShardul07/-VyomGarud-task  
+
+ Features
+
+- Modern UAV-themed landing page  
+- Fully responsive layout for all screen sizes  
+- Smooth **Framer Motion** animations  
+- Modular, reusable React components  
+- Custom Tailwind theme with brand colors  
+- Contact form UI  
+- Clean typography and spacing  
+- Deployed on **Vercel**
+
+---
+
+ Tech Stack
+
+| Technology | Purpose |
+|-----------|----------|
+| **Next.js (App Router)** | Framework, routing, rendering |
+| **React + TypeScript** | Component logic & type safety |
+| **Tailwind CSS v4** | Styling & utility classes |
+| **Framer Motion** | Animations |
+| **Vercel** | Deployment |
+
+---
+
+Folder Structure
+
+src/
+├── app/
+│ ├── layout.tsx
+│ ├── page.tsx
+│ └── globals.css
+├── components/
+│ ├── Hero.tsx
+│ ├── Highlights.tsx
+│ ├── ProductCard.tsx
+│ ├── Footer.tsx
+│ └── About.tsx
+└── tailwind.config.js
+
+yaml
+Copy code
+
+---
+
+Installation & Setup
+
+Clone the repository:
 
 ```bash
+git clone https://github.com/PrachiShardul07/-VyomGarud-task
+cd VyomGarud-task
+Install dependencies:
+
+bash
+Copy code
+npm install
+Run locally:
+
+bash
+Copy code
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Visit:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Deployment
+This project is deployed on Vercel, which provides:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Automatic builds
 
-## Learn More
+Global CDN caching
 
-To learn more about Next.js, take a look at the following resources:
+Zero-config for Next.js apps
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Live site:
+https://vyom-garud-task.vercel.app/
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
